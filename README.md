@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hey all, I'm RavenEcho39 🌿
 
-<!--
-**RavenEcho39/RavenEcho39** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative coder who loves baking
 
-Here are some ideas to get you started:
+> Software developer | Perl. Currently learning R. Into retro computing. 🛰️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- distributed systems
+- 🔨 Building a tool that scratches my own itch
+- 📚 Learning Lua and Scala
+- 🧪 Exploring developer tooling
+- 💬 Ask me about CSS
+- 🔭 Currently building a static site generator
+- 📍 Based in Sapporo Japan
+- 🌱 Learning Hungarian and Serbian
+- `JavaScript`
+- `Python & pandas`
+- `R`
+- `Kotlin`
+- `Julia`
+- `Python & PyTorch`
+- Never far from mechanical keyboards
+- Usually outside when the weather cooperates
+
+_That's all for now — have a great day._
